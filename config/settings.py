@@ -33,6 +33,9 @@ ALLOWED_HOSTS = os.environ.get('ALLOWED_HOSTS', '127.0.0.1,localhost').split(','
 CSRF_TRUSTED_ORIGINS = ['https://*.onrender.com']
 SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
 
+LOGIN_URL = '/api-auth/login/'
+LOGIN_REDIRECT_URL = '/dashboard/'
+
 
 # Application definition
 
