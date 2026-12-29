@@ -19,6 +19,7 @@ from django.urls import path,include
 from django.http import HttpResponse
 from drf_spectacular.views import SpectacularAPIView, SpectacularSwaggerView
 from shop.views import dashboard
+from django.shortcuts import render
 
 
 
@@ -26,14 +27,7 @@ from shop.views import dashboard
 
 
 def home(request):
-    return HttpResponse("""
-        <h1>Online StockBill</h1>
-        <p>...</p>
-        <ul>
-            <li><a href="/admin/">Admin panel</a></li>
-            <li><a href="/api/products/">Products API</a></li>
-        </ul>
-    """)
+    return render(request, 'shop/home.html')
 
 urlpatterns = [
     path('admin/', admin.site.urls),
